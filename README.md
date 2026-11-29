@@ -5,10 +5,10 @@
 
 [📦 下载 / Downloads](https://github.com/akura-x/ChibiMotion/releases) · [🐛 反馈问题 / Report an issue](https://github.com/akura-x/ChibiMotion/issues)
 
-> **v0.6.0 Beta 更新准备中 / Coming next:** 双小人自由摆放、各自独立摇晃，以及每次启动前的使用声明。查看 [v0.6 更新说明](RELEASE_NOTES_v0.6.0.md)。新版本须在 Releases 正式发布后才能下载。
+> **v0.6.0 Beta · Windows 10/11 (64-bit) · 免费使用 / Free to use · 闭源发行 / Closed source**  
+> 这是当前已发布的测试版本。正式下载文件以 [Releases](https://github.com/akura-x/ChibiMotion/releases) 页面实际发布的附件为准。
 
-> **v0.5.1 Beta · Windows 10/11 (64-bit) · 免费使用 / Free to use · 闭源发行 / Closed source**  
-> 这是预览测试版本。正式下载文件以 [Releases](https://github.com/akura-x/ChibiMotion/releases) 页面实际发布的附件为准。
+> **v0.8.2 Beta 更新准备中 / Coming next:** 自由绳索、单绳双人串联、自主走回、烟雾瞬移和动态表情。查看 [v0.8.2 更新说明](RELEASE_NOTES_v0.8.2.md)。新版本须在 Releases 正式发布后才能下载。
 
 ## ✨ 简介
 
@@ -18,6 +18,7 @@
 
 ## 🎮 主要功能
 
+- **双人模式**：支持两个内置角色自由摆放及独立动画。
 - **内置角色切换**：直接切换制作者预设的角色。
 - **惯性与回弹**：调整晃动强度、最大摆角、回弹速度和阻尼。
 - **独立部件动画**：已内置的尾巴及其他附加部件可使用自己的运动参数。
@@ -28,7 +29,7 @@
 
 ## 📥 下载和使用
 
-1. 在 [Releases](https://github.com/akura-x/ChibiMotion/releases) 下载 `ChibiMotion_v0.5.1_Windows.zip`（以实际发布的版本为准）。
+1. 在 [Releases](https://github.com/akura-x/ChibiMotion/releases) 下载 `ChibiMotion_v0.6.0_Windows.zip`（以实际发布的版本为准）。
 2. **完整解压** ZIP，不要在压缩包内直接运行。
 3. 双击 `ChibiMotion.exe` 启动。
 4. 双击系统托盘中的 ChibiMotion 图标进入基础设置；右键可切换角色、暂停、查看「关于 / 反馈 / 使用声明」或退出。
@@ -71,7 +72,7 @@
 
 **Platform:** Windows 10/11, x64. **Distribution:** Free beta, binary-only, closed-source.
 
-**Features:** Built-in character switching, customizable motion strength / tilt / spring speed / damping, per-character preferences, system-tray controls, and blinking. Public releases do **not** allow importing characters or images, adding parts, or editing anchors.
+**Features:** Single and dual character modes, built-in character switching, customizable motion strength / tilt / spring speed / damping, per-character preferences, system-tray controls, and blinking. Public releases do **not** allow importing characters or images, adding parts, or editing anchors.
 
 **Install:** Download the Windows ZIP from [Releases](https://github.com/akura-x/ChibiMotion/releases), extract it completely, and run `ChibiMotion.exe`. Python is not required.
 
