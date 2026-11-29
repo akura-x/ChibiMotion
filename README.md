@@ -5,10 +5,7 @@
 
 [📦 下载 / Downloads](https://github.com/akura-x/ChibiMotion/releases) · [🐛 反馈问题 / Report an issue](https://github.com/akura-x/ChibiMotion/issues)
 
-> **v0.6.0 Beta · Windows 10/11 (64-bit) · 免费使用 / Free to use · 闭源发行 / Closed source**  
-> 这是当前已发布的测试版本。正式下载文件以 [Releases](https://github.com/akura-x/ChibiMotion/releases) 页面实际发布的附件为准。
-
-> **v0.8.2 Beta 已更新 / Coming next:** 自由绳索、单绳双人串联、自主走回、烟雾瞬移和动态表情。查看 [v0.8.2 更新说明](RELEASE_NOTES_v0.8.2.md)。新版本须在 Releases 正式发布后才能下载。
+> **v0.8.2 Beta 已更新 :** 自由绳索、单绳双人串联、自主走回、烟雾瞬移和动态表情。查看 [v0.8.2 更新说明](RELEASE_NOTES_v0.8.2.md)。
 
 ## ✨ 简介
 
